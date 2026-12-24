@@ -1,0 +1,161 @@
+release,date,period,field,consensus,source,url
+NFP,2025-01-10,2024-12,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-december-non-farm-payrolls-256k-vs-160k-expected-20250110/
+NFP,2025-01-10,2024-12,consensus,160.0,Reuters poll (Reuters wire via Kitco),https://www.kitco.com/news/off-the-wire/2025-01-10/us-labor-market-exits-2024-strong-job-gains-drop-unemployment-rate
+NFP,2025-01-10,2024-12,unemployment_consensus,4.2,investingLive,https://investinglive.com/news/us-december-non-farm-payrolls-256k-vs-160k-expected-20250110/
+CPI,2025-01-15,2024-12,consensus,0.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-01-15/us-consumer-prices-rise-slightly-above-expectations-december
+CPI,2025-01-15,2024-12,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/01/15/cpi-inflation-december-2024-.html
+RETAIL,2025-01-16,2024-12,consensus,0.6,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-01-16/us-retail-sales-end-2024-solid-note-labor-market-healthy
+RETAIL,2025-01-16,2024-12,core_consensus,0.4,CNBC live blog (Dow Jones),https://www.cnbc.com/2025/01/15/stock-market-today-live-updates.html
+CORE_PCE,2025-01-31,2024-12,consensus,0.2,investingLive (CNBC/NBC: core 'in line with estimates'),https://investinglive.com/news/us-december-pce-core-28-vs-28-expected-20250131
+NFP,2025-02-07,2025-01,ahe_consensus,0.3,CNBC,https://www.cnbc.com/2025/02/07/jobs-report-january-2025.html
+NFP,2025-02-07,2025-01,consensus,170.0,Reuters poll (Reuters wire via Kitco),https://www.kitco.com/news/off-the-wire/2025-02-07/us-job-growth-takes-breather-unemployment-rate-40
+NFP,2025-02-07,2025-01,unemployment_consensus,4.1,investingLive,https://investinglive.com/news/us-january-non-farm-payrolls-143k-vs-170k-expected-20250207/
+CPI,2025-02-12,2025-01,consensus,0.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-02-12/us-consumer-prices-post-largest-increase-nearly-1-12-years-january
+CPI,2025-02-12,2025-01,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/02/12/cpi-january-2025.html
+RETAIL,2025-02-14,2025-01,consensus,-0.1,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-02-14/us-retail-sales-post-biggest-drop-nearly-two-years-amid-winter-freeze
+RETAIL,2025-02-14,2025-01,core_consensus,0.3,CNBC (via NBC News),https://www.nbcnews.com/business/business-news/retail-sales-slumped-09-january-much-expected-rcna192252
+CORE_PCE,2025-02-28,2025-01,consensus,0.3,MNI (Bloomberg consensus median),https://mnimarkets.com/articles/core-pce-unrounded-details-a-decent-beat-1740749743631
+NFP,2025-03-07,2025-02,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-january-non-farm-payrolls-151k-vs-160k-expected-20250307/
+NFP,2025-03-07,2025-02,consensus,160.0,Reuters poll (Reuters wire via KSL.com),https://www.ksl.com/article/51269808/us-job-growth-picks-up-in-february-unemployment-rate-rises-to-41
+NFP,2025-03-07,2025-02,unemployment_consensus,4.0,investingLive (URL slug says 'january' but headline is February),https://investinglive.com/news/us-january-non-farm-payrolls-151k-vs-160k-expected-20250307/
+CPI,2025-03-12,2025-02,consensus,0.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-03-12/us-consumer-inflation-cools-february-import-tariffs-hit
+CPI,2025-03-12,2025-02,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/03/12/cpi-inflation-report-february-2025.html
+RETAIL,2025-03-17,2025-02,consensus,0.6,Reuters poll (Reuters wire copy on itiger),https://www.itiger.com/hans/news/2520578881
+RETAIL,2025-03-17,2025-02,core_consensus,0.3,CNBC (via NBC New York),https://nbcnewyork.com/news/business/money-report/retail-sales-increased-0-2-in-february-less-than-expected/6189453
+CORE_PCE,2025-03-28,2025-02,consensus,0.3,CNBC via NBC News (Dow Jones survey),https://www.nbcnews.com/business/economy/core-inflation-february-hits-2point8-higher-spending-increases-rcna198565
+NFP,2025-04-04,2025-03,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-march-non-farm-payrolls-228k-vs-135k-expected-20250404/
+NFP,2025-04-04,2025-03,consensus,135.0,Reuters poll (Reuters wire via KSL.com),https://www.ksl.com/article/51289138/labor-market-shows-resilience-before-trade-tensions-escalation
+NFP,2025-04-04,2025-03,unemployment_consensus,4.1,"CNBC (Jeff Cox, via NBC San Diego)",https://www.nbcsandiego.com/news/business/money-report/u-s-payrolls-rise-by-by-228000-in-march-but-unemployment-rate-increases-to-4-2/3795188/
+CPI,2025-04-10,2025-03,consensus,0.1,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-04-10/us-consumer-prices-fell-first-time-nearly-five-years-ahead-tariffs
+CPI,2025-04-10,2025-03,core_consensus,0.3,FOX 5 New York (includes AP information),https://www.fox5ny.com/news/inflation-report-march-2025-trump-tariffs
+RETAIL,2025-04-16,2025-03,consensus,1.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-04-16/us-retail-sales-surge-march-due-motor-vehicle-buying-ahead-tariffs
+RETAIL,2025-04-16,2025-03,core_consensus,0.3,CNBC (via NBC Miami),https://nbcmiami.com/news/business/money-report/retail-sales-increased-1-4-in-march-greater-than-expected/3593104
+CORE_PCE,2025-04-30,2025-03,consensus,0.1,Fox Business (LSEG poll),https://www.foxbusiness.com/economy/march-2025-pce-inflation
+NFP,2025-05-02,2025-04,ahe_consensus,0.3,"CNBC (Jeff Cox, via NBC New York)",https://www.nbcnewyork.com/news/business/money-report/u-s-payroll-growth-totals-177000-in-april-topping-expectations/6248104/
+NFP,2025-05-02,2025-04,consensus,130.0,"Reuters poll (Reuters story by Lucia Mutikani via AAP; page undated, image path 20250502)",https://aapnews.aap.com.au/news/us-job-growth-slows-marginally-unemployment-steady
+NFP,2025-05-02,2025-04,unemployment_consensus,4.2,investingLive,https://investinglive.com/news/us-april-non-farm-payrolls-177k-vs-130k-expected-20250502/
+CPI,2025-05-13,2025-04,consensus,0.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-05-13/lower-food-prices-tame-us-consumer-inflation-april-tariffs-squeeze
+CPI,2025-05-13,2025-04,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/05/13/cpi-inflation-april-2025.html
+RETAIL,2025-05-15,2025-04,consensus,0.0,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-05-15/us-retail-sales-barely-rise-april
+RETAIL,2025-05-15,2025-04,core_consensus,0.3,CNBC live blog (Dow Jones),https://www.cnbc.com/2025/05/14/stock-market-today-live-updates.html
+CORE_PCE,2025-05-30,2025-04,consensus,0.1,CNBC via NBC News (Dow Jones consensus),https://www.nbcnews.com/business/economy/inflation-rate-slipped-2point1-april-lower-expected-rcna210003
+NFP,2025-06-06,2025-05,ahe_consensus,0.3,"CNBC (Jeff Cox, via NBC New York)",https://www.nbcnewyork.com/news/business/money-report/u-s-payrolls-increased-139000-in-may-more-than-expected-unemployment-at-4-2/6292472/
+NFP,2025-06-06,2025-05,consensus,130.0,Reuters poll (Reuters wire via Free Malaysia Today),https://www.freemalaysiatoday.com/category/business/2025/06/06/us-job-growth-slows-in-may-unemployment-rate-steady-at-4-2
+NFP,2025-06-06,2025-05,unemployment_consensus,4.2,investingLive,https://investinglive.com/news/us-april-non-farm-payrolls-139k-vs-130k-expected-20250606/
+CPI,2025-06-11,2025-05,consensus,0.2,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-06-11/us-consumer-prices-rise-moderately-tariffs-seen-fanning-inflation
+CPI,2025-06-11,2025-05,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/06/11/cpi-inflation-may-2025.html
+RETAIL,2025-06-17,2025-05,consensus,-0.7,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-06-17/weak-us-retail-sales-manufacturing-output-point-softening-economy
+RETAIL,2025-06-17,2025-05,core_consensus,0.1,CNBC (Dow Jones),https://www.cnbc.com/2025/06/17/retail-sales-may-2025-.html
+CORE_PCE,2025-06-27,2025-05,consensus,0.1,CNBC via NBC Los Angeles (Dow Jones consensus),https://www.nbclosangeles.com/news/business/money-report/core-inflation-rate-rose-to-2-7-in-may-more-than-expected-feds-preferred-gauge-shows/3733864/
+NFP,2025-07-03,2025-06,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-june-non-farm-payrolls-147k-vs-110k-expected-20250703/
+NFP,2025-07-03,2025-06,consensus,110.0,Reuters poll (Reuters wire via The Star),https://www.thestar.com.my/business/business-news/2025/07/03/us-job-growth-beats-expectations-in-june-unemployment-rate-dips-to-41
+NFP,2025-07-03,2025-06,unemployment_consensus,4.3,Reuters (via The Star),https://www.thestar.com.my/business/business-news/2025/07/03/us-job-growth-beats-expectations-in-june-unemployment-rate-dips-to-41
+CPI,2025-07-15,2025-06,consensus,0.3,Reuters poll (via KSL),https://www.ksl.com/article/51345880
+CPI,2025-07-15,2025-06,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/07/15/cpi-inflation-report-june-2025.html
+RETAIL,2025-07-17,2025-06,consensus,0.1,Reuters poll (via RTE),https://www.rte.ie/news/business/2025/0717/1524022-us-retail-sales-figures
+RETAIL,2025-07-17,2025-06,core_consensus,0.3,CNBC live blog (Dow Jones),https://www.cnbc.com/2025/07/16/stock-market-today-live-updates.html
+CORE_PCE,2025-07-31,2025-06,consensus,0.3,investingLive,https://investinglive.com/news/us-core-pce-for-june-yoy-28-vs-27-expected-20250731
+NFP,2025-08-01,2025-07,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-nonfarm-payroll-rises-by-73k-versus-110-k-estimate-unemployment-rate-42-20250801/
+NFP,2025-08-01,2025-07,consensus,110.0,Reuters poll (Reuters wire via KSL.com),https://www.ksl.com/article/51354514/trump-fires-bls-commissioner-as-jobs-report-shows-growth-slowed-sharply-in-july
+NFP,2025-08-01,2025-07,unemployment_consensus,4.2,investingLive,https://investinglive.com/news/us-nonfarm-payroll-rises-by-73k-versus-110-k-estimate-unemployment-rate-42-20250801/
+CPI,2025-08-12,2025-07,consensus,0.2,CNBC (Dow Jones),https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+CPI,2025-08-12,2025-07,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+RETAIL,2025-08-15,2025-07,consensus,0.5,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-08-15/us-retail-sales-rise-july-softening-job-market-poses-risk-spending
+RETAIL,2025-08-15,2025-07,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/08/15/treasury-yields-flat-ahead-of-import-price-retail-sales-data.html
+CORE_PCE,2025-08-29,2025-07,consensus,0.3,investingLive (CNBC/NBC: core 'in line with expectations'),https://investinglive.com/news/us-core-pce-for-july-yoy-29-vs-29-expected-20250829
+NFP,2025-09-05,2025-08,ahe_consensus,0.3,investingLive,https://investinglive.com/news/august-us-non-farm-payrolls-22k-vs-75k-expected-20250905/
+NFP,2025-09-05,2025-08,consensus,75.0,Reuters poll (Reuters wire via KSL.com),https://www.ksl.com/article/51370554/us-job-growth-weakened-sharply-in-august-unemployment-rate-rises-to-43
+NFP,2025-09-05,2025-08,unemployment_consensus,4.3,investingLive,https://investinglive.com/news/august-us-non-farm-payrolls-22k-vs-75k-expected-20250905/
+CPI,2025-09-11,2025-08,consensus,0.3,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-09-11/us-consumer-inflation-heats-weekly-jobless-claims-near-four-year-high
+CPI,2025-09-11,2025-08,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/09/11/consumer-prices-rose-at-annual-rate-of-2point9percent-in-august-as-weekly-jobless-claims-jump.html
+RETAIL,2025-09-16,2025-08,consensus,0.2,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2025-09-16/us-retail-sales-beat-expectations-august-weakening-labor-market-dims
+RETAIL,2025-09-16,2025-08,core_consensus,0.4,CNBC (Dow Jones),https://www.cnbc.com/2025/09/16/treasury-yields-trade-cautiously-ahead-of-federal-reserves-rate-call-this-week.html
+CORE_PCE,2025-09-26,2025-08,consensus,0.2,investingLive (Fox Business: 'in line with economists' expectations'),https://investinglive.com/news/us-august-pce-core-29-yy-vs-29-expected-20250926
+CPI,2025-10-24,2025-09,consensus,0.4,Reuters poll (via KSL),https://www.ksl.com/article/51394814/consumer-inflation-cools-in-september-shutdown-threatens-next-report
+CPI,2025-10-24,2025-09,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2025/10/24/cpi-inflation-september-2025.html
+NFP,2025-11-20,2025-09,ahe_consensus,0.3,CNBC,https://www.cnbc.com/2025/11/20/jobs-report-september-2025.html
+NFP,2025-11-20,2025-09,consensus,50.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-job-growth-beats-expectations-in-september-unemployment-rate-rises-to-44-4370444
+NFP,2025-11-20,2025-09,unemployment_consensus,4.3,investingLive,https://investinglive.com/news/september-us-non-farm-payrolls-119k-vs-50k-expected-20251120/
+RETAIL,2025-11-25,2025-09,consensus,0.4,Reuters poll (via RTE),https://www.rte.ie/news/business/2025/1125/1545784-us-retail-sales-figures
+RETAIL,2025-11-25,2025-09,core_consensus,0.3,CNBC (estimate source not named),https://www.cnbc.com/2025/11/25/core-wholesale-prices-rose-less-than-expected-in-september-retail-sales-gain.html
+CORE_PCE,2025-12-05,2025-09,consensus,0.2,investingLive (Fox Business: core monthly 'in line with expectations'),https://investinglive.com/news/us-personal-income-for-september-04-versus-03-pce-for-september-03-versus-03-exp-20251205
+NFP,2025-12-16,2025-11,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-november-non-farm-payrolls-64k-vs-50k-expected-20251216/
+NFP,2025-12-16,2025-11,consensus,50.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/job-growth-tops-expectations-in-november-retail-sales-unchanged-in-october-4410823
+NFP,2025-12-16,2025-11,unemployment_consensus,4.4,"Reuters survey (preview, Investing.com, 16 Dec 2025 00:03)",https://www.investing.com/news/economy-news/delayed-us-employment-reports-expected-to-show-softening-labor-market-4409629
+RETAIL,2025-12-16,2025-10,consensus,0.1,Reuters poll (via SRN News),https://srnnews.com/us-retail-sales-unexpectedly-unchanged-in-october/
+RETAIL,2025-12-16,2025-10,core_consensus,0.3,investingLive,https://investinglive.com/news/us-retail-sales-for-october-rises-by-00-versus-01-estimate-20251216
+NFP,2026-01-09,2025-12,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-december-non-farm-payrolls-50k-vs-60k-expected-20260109/
+NFP,2026-01-09,2025-12,consensus,60.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-job-growth-slows-in-december-unemployment-rate-eases-to-44-4439607
+NFP,2026-01-09,2025-12,unemployment_consensus,4.5,Reuters (via Investing.com),https://www.investing.com/news/economy-news/us-job-growth-slows-in-december-unemployment-rate-eases-to-44-4439607
+CPI,2026-01-13,2025-12,consensus,0.3,Reuters poll (via KSL),https://www.ksl.com/article/51432435/us-consumer-prices-increase-as-expected-in-december
+CPI,2026-01-13,2025-12,core_consensus,0.3,Yahoo Finance (Bloomberg estimates),https://finance.yahoo.com/news/inflation-eases-in-december-core-consumer-prices-rise-at-slowest-pace-since-march-2021-133127487.html
+RETAIL,2026-01-14,2025-11,consensus,0.4,Reuters poll (via Spokesman-Review),https://www.spokesman.com/stories/2026/jan/14/strong-us-retail-sales-in-november-underscore-econ
+RETAIL,2026-01-14,2025-11,core_consensus,0.3,CNBC (Dow Jones named for headline only),https://www.cnbc.com/2026/01/14/wholesale-inflation-was-softer-than-expected-retail-sales-moved-higher-in-november.html
+CORE_PCE,2026-01-22,2025-11,consensus,0.2,investingLive (Fox Business: in line with LSEG poll),https://investinglive.com/news/us-november-pce-inflation-28-vs-27-expected-20260122
+RETAIL,2026-02-10,2025-12,consensus,0.4,CNBC (Dow Jones),https://www.cnbc.com/2026/02/10/december-retail-sales-were-flat-missing-expectations.html
+RETAIL,2026-02-10,2025-12,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2026/02/10/december-retail-sales-were-flat-missing-expectations.html
+NFP,2026-02-11,2026-01,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-january-non-farm-payrolls-130k-vs-70k-expected-20260211/
+NFP,2026-02-11,2026-01,consensus,70.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-job-growth-accelerates-in-january-unemploymentrate-falls-to-43-4499934
+NFP,2026-02-11,2026-01,unemployment_consensus,4.4,"Reuters survey (preview, Investing.com, 11 Feb 2026 00:03)",https://www.investing.com/news/economy-news/us-job-growth-likely-picked-up-in-january-unemploymentrate-forecast-steady-at-44-4498675
+CPI,2026-02-13,2026-01,consensus,0.3,Reuters poll (via KSL),https://www.ksl.com/article/51448075/us-consumer-prices-rise-less-than-expected-in-january
+CPI,2026-02-13,2026-01,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2026/02/13/cpi-inflation-report-january-2026.html
+CORE_PCE,2026-02-20,2025-12,consensus,0.3,Fox Business (LSEG poll),https://foxbusiness.com/economy/december-2025-pce-inflation
+NFP,2026-03-06,2026-02,ahe_consensus,0.3,investingLive pre-release forecast distribution (no post-release investingLive headline found),https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-20260306/
+NFP,2026-03-06,2026-02,consensus,59.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-nonfarm-payrolls-decline-in-february-unemployment-rate-rises-to-44-4547006
+NFP,2026-03-06,2026-02,unemployment_consensus,4.3,"Reuters survey (preview, Investing.com, 6 Mar 2026 00:05)",https://www.investing.com/news/economy-news/slower-us-job-growth-expected-in-february-unemployment-rate-forecast-steady-at-43-4545999
+RETAIL,2026-03-06,2026-01,consensus,-0.3,investingLive,https://investinglive.com/news/us-january-retail-sales-02-vs-03-expected-20260306
+RETAIL,2026-03-06,2026-01,core_consensus,0.0,investingLive,https://investinglive.com/news/us-january-retail-sales-02-vs-03-expected-20260306
+CPI,2026-03-11,2026-02,consensus,0.3,Reuters poll (via KSL),https://www.ksl.com/article/51460373/us-consumer-prices-increase-moderately-before-iran-conflict
+CPI,2026-03-11,2026-02,core_consensus,0.2,CNBC (Dow Jones),https://www.cnbc.com/2026/03/11/cpi-inflation-report-february-2026.html
+CORE_PCE,2026-03-13,2026-01,consensus,0.4,investingLive (Newsquawk 0.4% exp; Fox Business: in line with LSEG poll),https://investinglive.com/news/us-pce-inflation-28-yy-vs-29-expected-20260313
+RETAIL,2026-04-01,2026-02,consensus,0.5,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-04-01/us-retail-sales-strong-february-iran-war-expected-hurt-spending
+RETAIL,2026-04-01,2026-02,core_consensus,0.3,CNBC live blog,https://www.cnbc.com/2026/03/31/stock-market-today-live-updates.html
+NFP,2026-04-03,2026-03,ahe_consensus,0.3,CNBC,https://www.cnbc.com/2026/04/03/jobs-report-march-2026-.html
+NFP,2026-04-03,2026-03,consensus,60.0,Reuters poll (Reuters wire via KSL.com),https://www.ksl.com/article/51476985/us-job-growth-accelerates-by-the-most-in-15-months-in-march
+NFP,2026-04-03,2026-03,unemployment_consensus,4.4,investingLive,https://investinglive.com/news/us-march-non-farm-payrolls-178k-vs-60k-expected-20260403/
+CORE_PCE,2026-04-09,2026-02,consensus,0.4,investingLive (Newsquawk 0.4% exp; Fox Business: in line with LSEG poll),https://investinglive.com/news/us-february-pce-inflation-28-yy-vs-28-expected-20260409
+CPI,2026-04-10,2026-03,consensus,0.9,Reuters poll (via KSL),https://www.ksl.com/article/51481816/record-surge-in-gasoline-prices-fuels-consumer-inflation-in-march
+CPI,2026-04-10,2026-03,core_consensus,0.3,CNBC (Dow Jones),https://www.cnbc.com/2026/04/10/cpi-inflation-report-march-2026.html
+RETAIL,2026-04-21,2026-03,consensus,1.4,Reuters poll (via KSL),https://www.ksl.com/article/51486409/record-surge-in-gasoline-receipts-boosts-us-retail-sales-in-march
+RETAIL,2026-04-21,2026-03,core_consensus,1.4,CNBC live blog (Dow Jones),https://www.cnbc.com/2026/04/20/stock-market-today-live-updates.html
+CORE_PCE,2026-04-30,2026-03,consensus,0.3,Newsquawk (Fox Business: in line with LSEG poll),https://www.newsquawk.com/headlines/us-core-pce-price-index-mom-mar-mm-03-vs-exp-03-prev-04
+NFP,2026-05-08,2026-04,ahe_consensus,0.3,CNBC,https://www.cnbc.com/2026/05/08/jobs-report-april-2026.html
+NFP,2026-05-08,2026-04,consensus,62.0,Reuters poll (Reuters wire via Kitco),https://www.kitco.com/news/off-the-wire/2026-05-08/april-jobs-report-shows-continued-strength
+NFP,2026-05-08,2026-04,unemployment_consensus,4.3,"Reuters survey (Reuters wire via Kitco, 6 May 2026)",https://www.kitco.com/news/off-the-wire/2026-05-06/increase-us-private-payrolls-april-consistent-stable-labor-market
+CPI,2026-05-12,2026-04,consensus,0.6,Reuters poll (via RTE),https://www.rte.ie/news/business/2026/0512/1572980-us-consumer-prices/
+CPI,2026-05-12,2026-04,core_consensus,0.3,Reuters preview (via Aaj News),https://english.aaj.tv/news/330458828
+RETAIL,2026-05-14,2026-04,consensus,0.5,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-05-14/tax-refunds-help-lift-us-retail-sales-drag-rising-inflation-looms
+RETAIL,2026-05-14,2026-04,core_consensus,0.6,investingLive,https://investinglive.com/news/us-retail-sales-for-april-05-vs-05-estimate-20260514/
+CORE_PCE,2026-05-28,2026-04,consensus,0.3,Fox Business (LSEG poll),https://www.foxbusiness.com/economy/april-2026-pce-inflation
+NFP,2026-06-05,2026-05,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-may-non-farm-payrolls-172k-vs-85k-expected-20260605/
+NFP,2026-06-05,2026-05,consensus,85.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-posts-another-month-of-strong-job-gains-in-may-unemployment-rate-steady-at-43-4728562
+NFP,2026-06-05,2026-05,unemployment_consensus,4.3,"Reuters survey (preview, Reuters wire via Kitco, 5 Jun 2026)",https://www.kitco.com/news/off-the-wire/2026-06-05/slower-steady-us-job-growth-anticipated-may
+CPI,2026-06-10,2026-05,consensus,0.5,Reuters preview (via Forth),https://www.forth.news/articles/Cbtv2o5pKQrsAygof49gu
+CPI,2026-06-10,2026-05,core_consensus,0.3,Reuters preview (via Forth),https://www.forth.news/articles/Cbtv2o5pKQrsAygof49gu
+RETAIL,2026-06-17,2026-05,consensus,0.5,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-06-17/strong-us-retail-sales-underscore-economys-resilience-despite-iran-war
+RETAIL,2026-06-17,2026-05,core_consensus,0.4,CNBC live blog (Dow Jones),https://www.cnbc.com/2026/06/16/stock-market-today-live-updates.html
+CORE_PCE,2026-06-25,2026-05,consensus,0.3,Newsquawk (Fox Business: core 'in line with expectations'),https://www.newsquawk.com/headlines/us-core-pce-price-index-mom-may-mm-03-vs-exp-03-prev-02
+NFP,2026-07-02,2026-06,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-june-non-farm-payrolls-57k-vs-110k-expected-20260702/
+NFP,2026-07-02,2026-06,consensus,110.0,Reuters poll (Reuters wire via Kitco),https://www.kitco.com/news/off-the-wire/2026-07-02/us-job-growth-slows-sharply-june-labor-force-participation-rate-more-5
+NFP,2026-07-02,2026-06,unemployment_consensus,4.3,investingLive,https://investinglive.com/news/us-june-non-farm-payrolls-57k-vs-110k-expected-20260702/
+CPI,2026-07-14,2026-06,consensus,-0.1,Reuters poll (via KSL),https://www.ksl.com/article/consumer-inflation-slows-more-than-expected-in-june/51597512
+CPI,2026-07-14,2026-06,core_consensus,0.2,CNBC (Dow Jones),https://www.cnbc.com/2026/07/14/consumer-price-index-inflation-report-june-2026.html
+RETAIL,2026-07-16,2026-06,consensus,0.2,Reuters poll (via The Star),https://www.thestar.com.my/business/business-news/2026/07/16/us-retail-sales-rise-marginally-in-june
+RETAIL,2026-07-16,2026-06,core_consensus,0.2,CNBC live blog (estimate source not named),https://www.cnbc.com/2026/07/15/stock-market-today-live-updates.html
+CORE_PCE,2026-07-30,2026-06,consensus,0.2,Fox Business (LSEG poll),https://www.foxbusiness.com/economy/june-2026-pce-inflation
+NFP,2026-08-07,2026-07,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-july-non-farm-payrolls-23k-vs-80k-expected/
+NFP,2026-08-07,2026-07,consensus,80.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-nonfarm-payrolls-fall-in-july-unemployment-rate-eases-to-41-4846486
+NFP,2026-08-07,2026-07,unemployment_consensus,4.2,"Reuters survey (preview, Reuters wire via Kitco, 7 Aug 2026)",https://www.kitco.com/news/off-the-wire/2026-08-07/us-job-growth-likely-picked-july-unemployment-rate-forecast-unchanged
+CPI,2026-08-12,2026-07,consensus,0.1,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-08-12/market-shrugs-line-july-cpi-report
+CPI,2026-08-12,2026-07,core_consensus,0.2,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-08-12/market-shrugs-line-july-cpi-report
+RETAIL,2026-08-14,2026-07,consensus,0.1,Reuters poll (via SRN News),https://srnnews.com/us-retail-sales-unexpectedly-fall-in-july/
+RETAIL,2026-08-14,2026-07,core_consensus,0.2,CNBC live blog (Dow Jones),https://www.cnbc.com/2026/08/13/stock-market-today-live-updates.html
+CORE_PCE,2026-08-26,2026-07,consensus,0.2,investingLive (Fox Business: in line with LSEG poll),https://investinglive.com/forex/us-july-core-pce-y-y-vs-3-3-expected/
+NFP,2026-09-04,2026-08,ahe_consensus,0.3,investingLive,https://investinglive.com/news/us-august-non-farm-payrolls-vs-56k-expected/
+NFP,2026-09-04,2026-08,consensus,56.0,Reuters poll (Reuters wire via Investing.com),https://www.investing.com/news/economy-news/us-nonfarm-payrolls-surge-in-august-unemployment-rate-steady-at-41-4889606
+NFP,2026-09-04,2026-08,unemployment_consensus,4.1,"Reuters survey (preview, Investing.com, 4 Sep 2026 00:04)",https://www.investing.com/news/economy-news/us-job-growth-expected-to-rebound-in-august-unemployment-rate-forecast-steady-at-41-4888813
+CPI,2026-09-11,2026-08,consensus,0.4,CNBC preview (Dow Jones),https://www.cnbc.com/2026/09/10/fridays-cpi-inflation-report-is-even-more-important-than-usual-heres-what-to-expect.html
+CPI,2026-09-11,2026-08,core_consensus,0.2,Reuters (via Kitco),https://www.kitco.com/news/off-the-wire/2026-09-11/us-consumer-prices-accelerate-august-push-fed-closer-rate-hike
+RETAIL,2026-09-16,2026-08,consensus,0.8,Reuters poll (via Kitco),https://www.kitco.com/news/off-the-wire/2026-09-16/robust-us-retail-sales-underscore-economys-resilience-inflation
+RETAIL,2026-09-16,2026-08,core_consensus,0.5,investingLive,https://investinglive.com/news/us-august-advance-retail-sales-vs-0-8-expected/
+CORE_PCE,2026-09-30,2026-08,consensus,0.3,Fox Business (investingLive also 0.3% exp),https://www.foxbusiness.com/economy/august-2026-pce-inflation

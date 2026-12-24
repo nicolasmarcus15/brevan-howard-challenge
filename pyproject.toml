@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brevan-howard-challenge"
+version = "0.1.0"
+description = "Algorithmic macro trading simulation around US economic releases"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
